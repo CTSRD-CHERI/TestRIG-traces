@@ -364,3 +364,6 @@
 .*/Toooba/unspecified/mtval/failure-2020-06-18_18:21:11.966705542_UTC.S
 .*/riscv-dv/rv64gc/disable_c.S
 # ---
+
+# Toooba/RVY requires an RV64Y implementation.
+.*/Toooba/RVY/.*\.S

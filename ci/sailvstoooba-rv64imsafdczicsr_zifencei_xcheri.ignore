@@ -1022,3 +1022,6 @@
 .*/Toooba/unspecified/sc/failure-2020-06-03_06:50:46.041557674_UTC.S
 .*/Toooba/unspecified/sc/failure-2020-06-03_07:17:53.848875383_UTC.S
 .*/riscv-dv/rv64gc/disable_c.S
+
+# Toooba/RVY requires an RV64Y implementation.
+.*/Toooba/RVY/.*\.S
